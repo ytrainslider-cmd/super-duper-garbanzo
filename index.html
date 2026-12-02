@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#111827">
+<title>Mijn Virtuele Stad</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="loading"><div class="loader"></div><strong>De stad wordt opgebouwd...</strong></div>
+<div id="hud">
+  <div class="topbar">
+    <div class="brand"><span class="brand-dot"></span><span>VIRTUELE STAD</span></div>
+    <div class="online"><span class="pulse"></span><span id="onlineCount">1 online</span></div>
+  </div>
+  <div class="help" id="help">Beweeg met de joystick · Kijk rond door te slepen</div>
+  <div class="bottom">
+    <div class="joystick" id="joy"><div class="joy-knob" id="knob"></div></div>
+    <div class="actions"><button id="jump" aria-label="Springen">↑<small>SPRING</small></button></div>
+  </div>
+  <div class="name-tag" id="nameTag"></div>
+</div>
+<div id="welcome" class="modal">
+  <div class="panel">
+    <div class="eyebrow">WELKOM IN DE STAD</div>
+    <h1>Jouw wereld.<br><span>Iedereen welkom.</span></h1>
+    <p>Verken de moderne stad en ontmoet andere bezoekers in realtime.</p>
+    <label for="playerName">Kies een spelersnaam</label>
+    <input id="playerName" maxlength="18" placeholder="Bijv. CityExplorer" autocomplete="nickname">
+    <button id="enter">GA DE STAD IN <span>→</span></button>
+    <div class="fine">Wees vriendelijk tegen andere spelers.</div>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="/game.js"></script>
+</body>
+</html>
